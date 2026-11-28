@@ -79,7 +79,6 @@ document.querySelectorAll(".zone").forEach(function(z,i){
   gsap.from(z.querySelector(".zone-img"),{clipPath:"inset(0 0 100% 0)",duration:1,ease:"osmo",scrollTrigger:{trigger:z,start:"top 82%"}});
   gsap.from(z.querySelector(".zone-text"),{x:(i%2? 50:-50),opacity:0,duration:.9,ease:"osmo",scrollTrigger:{trigger:z,start:"top 82%"}});
 });
-gsap.from(".g-item",{y:70,opacity:0,duration:.85,stagger:.07,ease:"osmo",scrollTrigger:{trigger:".gallery",start:"top 85%"}});
 gsap.from(".step",{y:50,opacity:0,duration:.8,stagger:.09,ease:"osmo",scrollTrigger:{trigger:".steps",start:"top 85%"}});
 gsap.from(".join-panel",{y:80,opacity:0,duration:.95,ease:"osmo",scrollTrigger:{trigger:".join-panel",start:"top 88%"}});
 /* parallax on all content images */
